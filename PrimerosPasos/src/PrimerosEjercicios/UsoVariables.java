@@ -19,6 +19,54 @@ public class UsoVariables {
 		 * Comentarios 
 		 * Para mas de una linea
 		 * */
+		
+		//Operadores Logicos
+		
+		int edadp =15;
+		edadp++;
+		
+		edadp+=10;
+		
+		System.out.println(edadp);
+		
+		
+		//moulo
+		
+		double num1=7;
+		double num2=15;
+		
+		System.out.println(num1%num2);
+		
+		
+		//Division de enteros Java
+		
+		int div1=5;
+		int div2=2;
+		
+		double resultado = div1/div2;
+		
+		System.out.println(resultado);
+		
+		//Division correcta double
+		
+		int div3=5;
+		double div4=2;
+		
+		// Almenos uno debe ser double
+		
+		double resultado2=div3/div4;
+		
+		System.out.println(resultado2);
+		
+		
+		//Concatenar 
+		
+		String nombre="Axel Tiene";
+		
+		System.out.println(nombre+resultado2);
+		
 	}
+	
+	
 
 }
