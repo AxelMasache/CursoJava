@@ -17,7 +17,8 @@ public class UsoVariables {
 		System.out.println(edad2);
 		/*
 		 * Comentarios 
-		 * Para mas de una linea*/
+		 * Para mas de una linea
+		 * */
 	}
 
 }
