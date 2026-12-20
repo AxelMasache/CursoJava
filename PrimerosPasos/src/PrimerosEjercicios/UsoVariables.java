@@ -77,6 +77,23 @@ public class UsoVariables {
 		*/
 		System.out.println(resultado4);
 		
+		// Errores de compilacion 
+		
+		byte numerop1=15;
+		
+		byte numerop2=25;
+		
+		/*
+		 *  Aunque byte pude contener esta suma java promociona sumas de bytes y shorts como int para evitar desbordamientos 
+		byte resultado5= numerop1 + numerop2;
+		*/
+		int resultado5= numerop1 + numerop2;
+		
+		// Se puede imprimir el tipo de un dato 
+		System.out.println(((Object)numerop1).getClass().getSimpleName());
+		System.out.println(((Object)(numerop1+numerop2)).getClass().getSimpleName());
+		
+		//La promocion de tipos en Java idea menores a int da int mayores se promueve al dato mas grande  
 		
 	}
 	
