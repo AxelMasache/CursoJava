@@ -61,9 +61,22 @@ public class UsoVariables {
 		
 		//Concatenar 
 		
-		String nombre="Axel Tiene";
-		
+		String nombre="Axel Tiene"; 
+		//  El mas une las variables guradadas en mmemoria  esto se denomina concatenacion.
 		System.out.println(nombre+resultado2);
+		
+		
+		//Declaracion multiple de variable
+		
+		int operador1=15, operador2=25, resultado4=operador1+operador2;
+		
+		/*
+		operador1=15;
+		operador2=25;
+		resultado4=operador1+operador2;
+		*/
+		System.out.println(resultado4);
+		
 		
 	}
 	
