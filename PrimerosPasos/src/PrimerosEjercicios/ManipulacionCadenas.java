@@ -1,9 +1,13 @@
 package PrimerosEjercicios;
 
+import java.util.Scanner;
+
 public class ManipulacionCadenas {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
+		
+		/*
 		
 		String nombre= "Frigodelfio";
 		
@@ -34,7 +38,15 @@ public class ManipulacionCadenas {
 		System.out.println(alumno1.equals(alumno2));
 		
 		System.out.println(alumno1.equalsIgnoreCase(alumno2));
+		*/
 		
+		String saludo = "Hola";
+		
+		saludo= saludo+"Mundo";
+		
+		System.out.println(saludo);
+		
+		Scanner entrada;
 
 	}
 
