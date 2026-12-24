@@ -19,6 +19,8 @@ public class EntradaDatos {
 		
 		System.out.println("EL nombre de usuaio es : "+nombre_usuario+" y su edad es :  "+ edad);
 		
+		entrada.nextLine();
+		
 		entrada.close();
 		
 	}
