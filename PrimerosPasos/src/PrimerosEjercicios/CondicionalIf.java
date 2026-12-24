@@ -19,6 +19,8 @@ public class CondicionalIf {
 		}else {
 			System.out.println("Eres menor de edad");
 		}
+		
+		entrada.close();
 
 	}
 
