@@ -19,7 +19,7 @@ public class EjercicioRecopilatorio {
 		System.out.println("Veamos cuantos intentos necesitas ");
 		System.out.println("---- Pensando . . . . ");
 		
-		while(numero_misterioso!=numero_usuario){
+		do{
 			numero_usuario=Integer.parseInt(JOptionPane.showInputDialog("Adivina el numero "));
 			
 			if(numero_misterioso!=numero_usuario) {
@@ -29,7 +29,7 @@ public class EjercicioRecopilatorio {
 					System.out.println("El numero misterios es mas Alto");
 				}
 			}numero_intentos ++;
-		}
+		}while(numero_misterioso!=numero_usuario);
 		System.out.println("Wow Has adivinado que el numero misterioso es "+numero_misterioso+" Y "
 				+ "te ha tomado"+numero_intentos+" intentos");
 		
